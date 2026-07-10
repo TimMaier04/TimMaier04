@@ -2,7 +2,7 @@
 
 ## 💻 Junior Fullstack Developer | DevOps Enthusiast
 
-Entwickle Webanwendungen mit **Java/Spring Boot** und **Angular** – mit besonderem Interesse an **automatisierten Deployment-Prozessen** und **Container-Technologien**.
+Ich entwickle Webanwendungen mit **Java/Spring Boot** und **Angular**, mit besonderem Interesse an **automatisierten Deployment-Prozessen** und **Container-Technologien**.
 
 ### 🛠️ Tech Stack
 
