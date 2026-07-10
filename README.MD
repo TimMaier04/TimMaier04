@@ -27,7 +27,7 @@ Entwickle Webanwendungen mit **Java/Spring Boot** und **Angular** – mit besond
 ### 🎯 Aktuell
 
 - 🔧 Arbeit mit CI/CD Pipelines und Docker-Containerisierung
-- 📚 FIAE-Ausbildung (Abschluss Sommer 2026)
+- 📚 Ausgebildeter Fachinformatiker Anwendungsentwicklung (IHK)
 - 🌱 Vertiefung in Kubernetes und Cloud-Infrastruktur
 - 🚀 Auf der Suche nach der nächsten Herausforderung als Fullstack Developer
 
