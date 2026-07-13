@@ -1,6 +1,6 @@
 # Hi, ich bin Tim 👋
 
-## 💻 Junior Fullstack Developer | DevOps Enthusiast
+## Junior Fullstack Developer | DevOps Enthusiast
 
 Ich entwickle Webanwendungen mit **Java/Spring Boot** und **Angular**, mit besonderem Interesse an **automatisierten Deployment-Prozessen** und **Container-Technologien**.
 
