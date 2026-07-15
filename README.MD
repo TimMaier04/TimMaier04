@@ -26,6 +26,7 @@ Ich entwickle Webanwendungen mit **Java/Spring Boot** und **Angular**, mit beson
 
 ### 🎯 Aktuell
 
-- 🔧 Arbeit mit CI/CD Pipelines und Docker-Containerisierung
 - 📚 Ausgebildeter Fachinformatiker Anwendungsentwicklung (IHK)
+- 🌱 Vertiefung in Kubernetes und Cloud-Infrastruktur
+- 👨‍💻 Weiterentwicklung von Blockwright - mein IHK Abschlussprojekt
 - 🚀 Auf der Suche nach der nächsten Herausforderung als Fullstack Developer
